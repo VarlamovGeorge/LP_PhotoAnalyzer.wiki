@@ -1,4 +1,4 @@
-# Полезные команды для упраления Docker и Docker Compose
+# Полезные команды для управления Docker и Docker Compose
 
 * Очистить docker от мусора
 ```
